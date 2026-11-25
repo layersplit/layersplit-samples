@@ -1,0 +1,102 @@
+{
+  "id": "logo",
+  "title": "Northpeak outdoor brand logo",
+  "group": "Logo",
+  "mode": "all layers",
+  "width": 1280,
+  "height": 960,
+  "sourceWidth": 2368,
+  "sourceHeight": 1776,
+  "passes": 1,
+  "seconds": 61,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/logo",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Orange Sun",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        421,
+        104,
+        856,
+        423
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Geometric Mountain Peaks",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        310,
+        253,
+        951,
+        587
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Left Star Icon",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        198,
+        286,
+        352,
+        436
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Right Star Icon",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        924,
+        286,
+        1078,
+        436
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Headline NORTHPEAK",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        130,
+        630,
+        1166,
+        748
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Subtitle TRAIL & CAMP",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        344,
+        783,
+        962,
+        823
+      ]
+    }
+  ]
+}

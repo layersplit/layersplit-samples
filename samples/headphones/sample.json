@@ -1,0 +1,116 @@
+{
+  "id": "headphones",
+  "title": "Wireless headphones product banner",
+  "group": "Product",
+  "mode": "all layers",
+  "width": 1280,
+  "height": 960,
+  "sourceWidth": 2368,
+  "sourceHeight": 1776,
+  "passes": 1,
+  "seconds": 56,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/headphones",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Pink Circle Backdrop",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        632,
+        58,
+        1127,
+        566
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Peach Cylinder Podium",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        972,
+        583,
+        1195,
+        820
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Light Blue Podium",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        522,
+        689,
+        1047,
+        898
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "White Over-Ear Headphones",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        625,
+        145,
+        1014,
+        631
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Headline Text SILENCE, UPGRADED",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        70,
+        151,
+        605,
+        466
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Feature Text Up to 40h battery",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        86,
+        450,
+        494,
+        547
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Price Text $129",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        84,
+        532,
+        458,
+        717
+      ]
+    }
+  ]
+}

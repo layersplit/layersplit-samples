@@ -1,0 +1,131 @@
+{
+  "id": "resplit",
+  "title": "Desk flat-lay after Split again",
+  "group": "Split again",
+  "mode": "split again",
+  "modeNote": "4 individual pin layers replaced \"Enamel Pins (set of 4)\" in place",
+  "width": 1280,
+  "height": 1280,
+  "sourceWidth": 2048,
+  "sourceHeight": 2048,
+  "passes": 2,
+  "seconds": 137,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/resplit",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Spiral Notebook with Sketches",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        6,
+        166,
+        654,
+        1058
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Coffee Cup with Steam",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        816,
+        2,
+        1250,
+        412
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Brass Fountain Pen",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        572,
+        956,
+        1243,
+        1219
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Cactus in Pot Pin",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        904,
+        627,
+        1003,
+        782
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Blue Cloud Pin",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        776,
+        662,
+        892,
+        750
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Red Heart Pin",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        1018,
+        665,
+        1121,
+        766
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Yellow Lightning Bolt Pin",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        685,
+        634,
+        771,
+        776
+      ]
+    },
+    {
+      "id": 7,
+      "zIndex": 8,
+      "file": "l07.webp",
+      "name": "Red IDEAS Label",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        336,
+        307,
+        367,
+        338
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "jazz",
+  "title": "Midnight jazz festival poster",
+  "group": "Poster",
+  "mode": "all layers",
+  "width": 960,
+  "height": 1280,
+  "sourceWidth": 1776,
+  "sourceHeight": 2368,
+  "passes": 1,
+  "seconds": 77,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/jazz",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "String Lights Garland",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        2,
+        0,
+        657,
+        100
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Live Badge Text",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        803,
+        26,
+        928,
+        87
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Headline Text MIDNIGHT JAZZ",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        68,
+        130,
+        907,
+        276
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Subtitle Text Lakeside Festival",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        251,
+        300,
+        741,
+        332
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Night Sky Stars",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        49,
+        311,
+        927,
+        674
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Full Moon",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        576,
+        352,
+        845,
+        623
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Middle Hill Layer",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        0,
+        659,
+        960,
+        950
+      ]
+    },
+    {
+      "id": 7,
+      "zIndex": 8,
+      "file": "l07.webp",
+      "name": "Back Hill Layer",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        0,
+        554,
+        566,
+        875
+      ]
+    },
+    {
+      "id": 8,
+      "zIndex": 9,
+      "file": "l08.webp",
+      "name": "Front Hill Layer",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        0,
+        764,
+        960,
+        1248
+      ]
+    },
+    {
+      "id": 9,
+      "zIndex": 10,
+      "file": "l09.webp",
+      "name": "Foreground Hill with Foliage Silhouettes",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        0,
+        955,
+        960,
+        1266
+      ]
+    },
+    {
+      "id": 10,
+      "zIndex": 11,
+      "file": "l10.webp",
+      "name": "Fireflies and Glowing Dots",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        89,
+        769,
+        895,
+        1245
+      ]
+    },
+    {
+      "id": 11,
+      "zIndex": 12,
+      "file": "l11.webp",
+      "name": "Saxophonist Silhouette",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        112,
+        637,
+        360,
+        1229
+      ]
+    }
+  ]
+}

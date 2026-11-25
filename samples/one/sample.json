@@ -1,0 +1,33 @@
+{
+  "id": "one",
+  "title": "Retro tangerine radio (One element)",
+  "group": "One element",
+  "mode": "one element",
+  "modeNote": "1 targeted element + free reconstructed background",
+  "width": 1280,
+  "height": 960,
+  "sourceWidth": 2048,
+  "sourceHeight": 1536,
+  "passes": 1,
+  "seconds": 29,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/one",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "The tangerine-orange retro radio",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        954,
+        476,
+        1188,
+        695
+      ]
+    }
+  ]
+}

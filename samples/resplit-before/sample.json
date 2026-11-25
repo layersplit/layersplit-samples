@@ -1,0 +1,89 @@
+{
+  "id": "resplit-before",
+  "title": "Desk flat-lay before Split again",
+  "group": "Split again",
+  "mode": "split again",
+  "modeNote": "Before Split again: 4 enamel pins grouped on layer \"Enamel Pins (set of 4)\"",
+  "width": 1280,
+  "height": 1280,
+  "sourceWidth": 2048,
+  "sourceHeight": 2048,
+  "passes": 1,
+  "seconds": 93,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/resplit-before",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Spiral Notebook with Sketches",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        6,
+        166,
+        654,
+        1058
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Coffee Cup with Steam",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        816,
+        2,
+        1250,
+        412
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Brass Fountain Pen",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        572,
+        956,
+        1243,
+        1219
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Enamel Pins (set of 4)",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        685,
+        627,
+        1121,
+        782
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Red IDEAS Label",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        336,
+        307,
+        367,
+        338
+      ]
+    }
+  ]
+}

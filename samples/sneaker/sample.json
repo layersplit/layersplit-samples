@@ -1,0 +1,119 @@
+{
+  "id": "sneaker",
+  "title": "Sneaker sale banner",
+  "group": "Product",
+  "mode": "all layers",
+  "width": 1280,
+  "height": 720,
+  "sourceWidth": 2560,
+  "sourceHeight": 1440,
+  "passes": 2,
+  "seconds": 283,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/sneaker",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 5,
+      "zIndex": 1,
+      "file": "l05.webp",
+      "name": "Background Sneaker",
+      "kind": "object",
+      "pass": 1,
+      "box": [
+        807,
+        286,
+        1241,
+        548
+      ],
+      "hiddenBehind": [
+        "Foreground Sneaker"
+      ]
+    },
+    {
+      "id": 0,
+      "zIndex": 2,
+      "file": "l00.webp",
+      "name": "STRIDE Logo Text",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        40,
+        39,
+        230,
+        71
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 3,
+      "file": "l01.webp",
+      "name": "Headline Text SUMMER",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        37,
+        166,
+        527,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 4,
+      "file": "l02.webp",
+      "name": "Headline Text SALE",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        38,
+        324,
+        528,
+        556
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 5,
+      "file": "l03.webp",
+      "name": "Shop Now Button",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        39,
+        607,
+        287,
+        673
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 6,
+      "file": "l04.webp",
+      "name": "Red 40% OFF Badge",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        1072,
+        39,
+        1250,
+        219
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Foreground Sneaker",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        550,
+        115,
+        1014,
+        598
+      ]
+    }
+  ]
+}

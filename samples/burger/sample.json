@@ -1,0 +1,172 @@
+{
+  "id": "burger",
+  "title": "Burger week promotional poster",
+  "group": "Poster",
+  "mode": "all layers",
+  "width": 960,
+  "height": 1280,
+  "sourceWidth": 1776,
+  "sourceHeight": 2368,
+  "passes": 1,
+  "seconds": 77,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/burger",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Headline BURGER WEEK",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        54,
+        26,
+        919,
+        382
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Floating Sesame Seeds",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        67,
+        413,
+        960,
+        1023
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Top Sesame Bun",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        239,
+        374,
+        705,
+        561
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Tomato Slices",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        229,
+        681,
+        724,
+        823
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Melted Cheese Slice",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        216,
+        564,
+        721,
+        713
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Red Onion Ring (Left)",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        50,
+        742,
+        214,
+        872
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Red Onion Ring (Right)",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        759,
+        913,
+        912,
+        1009
+      ]
+    },
+    {
+      "id": 7,
+      "zIndex": 8,
+      "file": "l07.webp",
+      "name": "Bottom Bun",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        233,
+        1117,
+        703,
+        1258
+      ]
+    },
+    {
+      "id": 8,
+      "zIndex": 9,
+      "file": "l08.webp",
+      "name": "Grilled Burger Patty",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        228,
+        950,
+        703,
+        1127
+      ]
+    },
+    {
+      "id": 9,
+      "zIndex": 10,
+      "file": "l09.webp",
+      "name": "Lettuce Leaf",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        198,
+        809,
+        742,
+        987
+      ]
+    },
+    {
+      "id": 10,
+      "zIndex": 11,
+      "file": "l10.webp",
+      "name": "Date Text OCT 3-9",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        731,
+        1042,
+        942,
+        1259
+      ]
+    }
+  ]
+}

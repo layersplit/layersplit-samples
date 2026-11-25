@@ -1,0 +1,102 @@
+{
+  "id": "thumb-barista",
+  "title": "Barista secrets video thumbnail",
+  "group": "Thumbnail",
+  "mode": "all layers",
+  "width": 1280,
+  "height": 719,
+  "sourceWidth": 2560,
+  "sourceHeight": 1437,
+  "passes": 1,
+  "seconds": 53,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/thumb-barista",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "White Polka Dots (set of 5)",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        0,
+        10,
+        1278,
+        686
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Red Curved Arrow",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        271,
+        468,
+        445,
+        615
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Headline Text HOME BARISTA 3 SECRETS",
+      "kind": "text",
+      "pass": 0,
+      "box": [
+        64,
+        23,
+        724,
+        485
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Play Button Icon",
+      "kind": "graphic",
+      "pass": 0,
+      "box": [
+        1183,
+        15,
+        1269,
+        101
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Iced Coffee Glass on Wooden Coaster",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        458,
+        417,
+        669,
+        719
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Happy Woman Pointing",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        670,
+        14,
+        1277,
+        719
+      ]
+    }
+  ]
+}

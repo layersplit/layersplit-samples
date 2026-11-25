@@ -1,0 +1,60 @@
+{
+  "id": "photo",
+  "title": "Studio group portrait",
+  "group": "Photo",
+  "mode": "all layers",
+  "width": 1280,
+  "height": 960,
+  "sourceWidth": 2048,
+  "sourceHeight": 1536,
+  "passes": 1,
+  "seconds": 46,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/photo",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Man in Yellow Sweater Holding Mug",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        76,
+        64,
+        540,
+        960
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Woman in White Jacket",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        764,
+        152,
+        1178,
+        960
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Woman in Terracotta Suit",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        464,
+        119,
+        857,
+        960
+      ]
+    }
+  ]
+}
