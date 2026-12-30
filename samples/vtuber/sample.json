@@ -1,0 +1,275 @@
+{
+  "id": "vtuber",
+  "title": "Fox-girl VTuber character",
+  "group": "Character",
+  "mode": "all layers",
+  "width": 832,
+  "height": 1248,
+  "sourceWidth": 1024,
+  "sourceHeight": 1536,
+  "passes": 5,
+  "seconds": 266,
+  "original": "original.jpg",
+  "background": "background.jpg",
+  "url": "https://layersplit.com/examples/vtuber",
+  "credit": "Fictional image made for this demo",
+  "layers": [
+    {
+      "id": 0,
+      "zIndex": 1,
+      "file": "l00.webp",
+      "name": "Fox tail",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        441,
+        445,
+        771,
+        744
+      ],
+      "hiddenBehind": [
+        "Plaid pleated skirt"
+      ]
+    },
+    {
+      "id": 1,
+      "zIndex": 2,
+      "file": "l01.webp",
+      "name": "Long wavy back hair",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        156,
+        52,
+        586,
+        508
+      ],
+      "hiddenBehind": [
+        "Beige knit cardigan with hand in pocket",
+        "Face and neck (restored forehead)"
+      ]
+    },
+    {
+      "id": 2,
+      "zIndex": 3,
+      "file": "l02.webp",
+      "name": "Right thigh and knee",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        250,
+        673,
+        346,
+        892
+      ]
+    },
+    {
+      "id": 3,
+      "zIndex": 4,
+      "file": "l03.webp",
+      "name": "Right navy knee-high sock",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        275,
+        879,
+        381,
+        1195
+      ]
+    },
+    {
+      "id": 4,
+      "zIndex": 5,
+      "file": "l04.webp",
+      "name": "Right brown loafer shoe",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        308,
+        1085,
+        385,
+        1208
+      ]
+    },
+    {
+      "id": 5,
+      "zIndex": 6,
+      "file": "l05.webp",
+      "name": "Left thigh and knee",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        333,
+        683,
+        439,
+        872
+      ]
+    },
+    {
+      "id": 6,
+      "zIndex": 7,
+      "file": "l06.webp",
+      "name": "Left brown leather loafer",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        433,
+        994,
+        510,
+        1153
+      ]
+    },
+    {
+      "id": 7,
+      "zIndex": 8,
+      "file": "l07.webp",
+      "name": "Left dark navy knee-high sock",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        371,
+        829,
+        491,
+        1042
+      ]
+    },
+    {
+      "id": 8,
+      "zIndex": 9,
+      "file": "l08.webp",
+      "name": "Plaid pleated skirt",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        190,
+        461,
+        511,
+        691
+      ],
+      "hiddenBehind": [
+        "Beige knit cardigan with hand in pocket"
+      ]
+    },
+    {
+      "id": 9,
+      "zIndex": 10,
+      "file": "l09.webp",
+      "name": "Collared shirt with red ribbon bow",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        340,
+        248,
+        433,
+        371
+      ]
+    },
+    {
+      "id": 10,
+      "zIndex": 11,
+      "file": "l10.webp",
+      "name": "Navy and plaid vest with pocket watch",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        273,
+        260,
+        457,
+        553
+      ],
+      "hiddenBehind": [
+        "Beige knit cardigan with hand in pocket"
+      ]
+    },
+    {
+      "id": 11,
+      "zIndex": 12,
+      "file": "l11.webp",
+      "name": "Beige knit cardigan with hand in pocket",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        172,
+        255,
+        548,
+        661
+      ]
+    },
+    {
+      "id": 12,
+      "zIndex": 13,
+      "file": "l12.webp",
+      "name": "Waving right hand",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        132,
+        202,
+        237,
+        318
+      ]
+    },
+    {
+      "id": 13,
+      "zIndex": 14,
+      "file": "l13.webp",
+      "name": "Fox ears and upper back hair",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        238,
+        0,
+        495,
+        248
+      ],
+      "hiddenBehind": [
+        "Front bangs and side hair curls"
+      ]
+    },
+    {
+      "id": 14,
+      "zIndex": 15,
+      "file": "l14.webp",
+      "name": "Face and neck (restored forehead)",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        317,
+        108,
+        444,
+        280
+      ],
+      "hiddenBehind": [
+        "Front bangs and side hair curls"
+      ]
+    },
+    {
+      "id": 15,
+      "zIndex": 16,
+      "file": "l15.webp",
+      "name": "Front bangs and side hair curls",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        272,
+        62,
+        479,
+        355
+      ]
+    },
+    {
+      "id": 16,
+      "zIndex": 17,
+      "file": "l16.webp",
+      "name": "White flower hair accessory",
+      "kind": "object",
+      "pass": 0,
+      "box": [
+        416,
+        98,
+        470,
+        141
+      ]
+    }
+  ]
+}

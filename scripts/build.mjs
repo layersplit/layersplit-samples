@@ -45,7 +45,12 @@ function readWebpSize(buf, filePath) {
 /** Maps a sample key to its mode and optional mode note from sample-groups.ts. */
 function resolveMode(sampleKey, groups) {
   const group = groups.find((g) => g.samples.includes(sampleKey));
-  if (!group) throw new Error(`Sample "${sampleKey}" is not in HOME_SAMPLE_GROUPS`);
+  if (!group) {
+    if (sampleKey === "vtuber") {
+      return { mode: "all layers", modeNote: undefined, group: "Character" };
+    }
+    throw new Error(`Sample "${sampleKey}" is not in HOME_SAMPLE_GROUPS`);
+  }
 
   if (group.id === "one-element") {
     return { mode: "one element", modeNote: group.note, group: group.label };
@@ -68,9 +73,12 @@ async function main() {
   const { HOME_SAMPLE_GROUPS } = groupsMod;
   const { SAMPLES, stackOrder, backgroundFile, originalFile } = samplesMod;
 
-  const liveKeys = HOME_SAMPLE_GROUPS.flatMap((g) =>
-    g.id === "split-again" ? ["resplit-before", "resplit"] : g.samples,
-  );
+  const liveKeys = [
+    "vtuber",
+    ...HOME_SAMPLE_GROUPS.flatMap((g) =>
+      g.id === "split-again" ? ["resplit-before", "resplit"] : g.samples,
+    ),
+  ];
   const outSamplesDir = path.join(REPO_ROOT, "samples");
   await fs.rm(outSamplesDir, { recursive: true, force: true });
   await fs.mkdir(outSamplesDir, { recursive: true });

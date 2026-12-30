@@ -1,12 +1,13 @@
 # LayerSplit samples: real image-to-layers results
 
-Eleven real splits produced by [LayerSplit](https://layersplit.com), saved as returned by the pipeline: the flat input image, the filled-in background, every layer as a transparent WebP, and a JSON manifest with each layer's name, kind, stacking order, and pixel bounding box.
-They correspond to the live demo examples on LayerSplit, published under CC BY 4.0 for anyone evaluating image layer decomposition, building PSD/canvas tooling, or inspecting multi-pass occlusion completion.
+Twelve real splits produced by [LayerSplit](https://layersplit.com), an [image to layers](https://layersplit.com) tool, saved as returned by the pipeline: the flat input image, the filled-in background, every layer as a transparent WebP, and a JSON manifest with each layer's name, kind, stacking order, and pixel bounding box.
+They correspond to the live demo examples on LayerSplit, published under CC BY 4.0 for anyone evaluating image layer decomposition, Live2D character part prep, PSD/canvas tooling, or multi-pass occlusion completion.
 
 | Sample | Image | Layers | Mode | Live example |
 |---|---|---|---|---|
+| `vtuber` | Fox-girl VTuber character (832x1248) | 17 | all layers | [layersplit.com/examples/vtuber](https://layersplit.com/examples/vtuber) |
 | `thumb-barista` | Barista secrets video thumbnail (1280x719) | 6 | all layers | [layersplit.com/examples/thumb-barista](https://layersplit.com/examples/thumb-barista) |
-| `character` | Twin-tail character with spellbook (1280x1280) | 13 | all layers | [layersplit.com/examples/character](https://layersplit.com/examples/character) |
+| `character` | Neon Pulse character poster (1248x832) | 10 | all layers | [layersplit.com/examples/character](https://layersplit.com/examples/character) |
 | `photo` | Studio group portrait (1280x960) | 3 | all layers | [layersplit.com/examples/photo](https://layersplit.com/examples/photo) |
 | `logo` | Northpeak outdoor brand logo (1280x960) | 6 | all layers | [layersplit.com/examples/logo](https://layersplit.com/examples/logo) |
 | `sneaker` | Sneaker sale banner (1280x720) | 7 | all layers | [layersplit.com/examples/sneaker](https://layersplit.com/examples/sneaker) |
@@ -81,6 +82,7 @@ Each `sample.json` describes the canvas and layers in stacking order (`zIndex` f
 
 ## What to look at
 
+- **Multi-pass character & Live2D part separation.** `vtuber` (`passes: 5`, 17 layers) splits a full-body anime illustration into separated hair strands, bangs, ears, face, torso/vest, knit cardigan, pleated skirt, legs, tail, and accessories with occluded hair, forehead, and vest regions restored behind overlapping layers. See the [character to layers](https://layersplit.com/character-to-layers) workflow for details.
 - **Completed hidden parts.** In `sneaker` (`passes: 2`), `Foreground Sneaker` covers the heel of `Background Sneaker`.
   The foreground shoe is lifted in `pass: 0`, and `Background Sneaker` is extracted in `pass: 1` with `hiddenBehind: ["Foreground Sneaker"]` and its covered heel restored.
 - **Filled backgrounds.** Every `background.jpg` reconstructs what lies behind the removed elements instead of leaving transparent holes.
@@ -105,7 +107,7 @@ node scripts/build.mjs --source /path/to/ZShip/apps/layersplit
 
 ## Licence and credits
 
-All 11 sample images are fictional images created specifically for this demo; no private user uploads are included.
+All 12 sample images are fictional images created specifically for this demo; no private user uploads are included.
 The split results (filled backgrounds, transparent layer WebPs, and JSON manifests) and demo images are licensed under [CC BY 4.0](LICENSE), attribution `"LayerSplit, https://layersplit.com"`.
 
-Explore the interactive workbench and export layered PSDs or PNG ZIPs at [LayerSplit](https://layersplit.com), or try workflows like [photo to PSD](https://layersplit.com/photo-to-psd) and [background splitter](https://layersplit.com/background-splitter).
+Explore the interactive workbench to [separate an image into layers](https://layersplit.com) and export layered PSDs or PNG ZIPs, inspect local PSD files in the browser with [PSD layer extractor](https://layersplit.com/psd-layer-extractor), or try workflows like [character to layers](https://layersplit.com/character-to-layers), [photo to PSD](https://layersplit.com/photo-to-psd), and [background splitter](https://layersplit.com/background-splitter).

@@ -1,14 +1,14 @@
 {
   "id": "character",
-  "title": "Twin-tail character with spellbook",
+  "title": "Neon Pulse character poster",
   "group": "Character",
   "mode": "all layers",
-  "width": 1280,
-  "height": 1280,
-  "sourceWidth": 2048,
-  "sourceHeight": 2048,
+  "width": 1248,
+  "height": 832,
+  "sourceWidth": 1248,
+  "sourceHeight": 832,
   "passes": 1,
-  "seconds": 164,
+  "seconds": 69,
   "original": "original.jpg",
   "background": "background.jpg",
   "url": "https://layersplit.com/examples/character",
@@ -18,182 +18,140 @@
       "id": 0,
       "zIndex": 1,
       "file": "l00.webp",
-      "name": "Back Hair and Twin Tails",
+      "name": "Mechanical Bird Companion",
       "kind": "object",
       "pass": 0,
       "box": [
-        53,
-        14,
-        1256,
-        1127
+        926,
+        25,
+        1173,
+        246
       ]
     },
     {
       "id": 1,
       "zIndex": 2,
       "file": "l01.webp",
-      "name": "Body and Outfit",
+      "name": "Holographic Vinyl Record",
       "kind": "object",
       "pass": 0,
       "box": [
-        119,
-        638,
-        1098,
-        1281
+        30,
+        144,
+        280,
+        365
       ]
     },
     {
       "id": 2,
       "zIndex": 3,
       "file": "l02.webp",
-      "name": "Face Base",
+      "name": "Pink Cassette Tape",
       "kind": "object",
       "pass": 0,
       "box": [
-        434,
-        262,
-        888,
-        666
+        45,
+        356,
+        210,
+        487
       ]
     },
     {
       "id": 3,
       "zIndex": 4,
       "file": "l03.webp",
-      "name": "Hair Ribbons",
+      "name": "Amber Transparent Cassette Tape",
       "kind": "object",
       "pass": 0,
       "box": [
-        272,
-        104,
-        992,
-        453
+        108,
+        488,
+        265,
+        612
       ]
     },
     {
       "id": 4,
       "zIndex": 5,
       "file": "l04.webp",
-      "name": "Held Spellbook",
+      "name": "Character Body and Hair",
       "kind": "object",
       "pass": 0,
       "box": [
-        81,
-        689,
-        440,
-        1097
+        316,
+        24,
+        1059,
+        832
       ]
     },
     {
       "id": 5,
       "zIndex": 6,
       "file": "l05.webp",
-      "name": "Pocket Watch Compass Brooch",
+      "name": "Black and Red Cap",
       "kind": "object",
       "pass": 0,
       "box": [
-        696,
-        774,
-        795,
-        898
+        435,
+        0,
+        751,
+        197
       ]
     },
     {
       "id": 6,
       "zIndex": 7,
       "file": "l06.webp",
-      "name": "Neck Ribbon",
+      "name": "Futuristic Keytar Instrument",
       "kind": "object",
       "pass": 0,
       "box": [
-        448,
-        770,
-        735,
-        1109
+        410,
+        286,
+        1178,
+        813
       ]
     },
     {
       "id": 7,
       "zIndex": 8,
       "file": "l07.webp",
-      "name": "Neck",
-      "kind": "object",
+      "name": "Red Capsule Badge Base",
+      "kind": "graphic",
       "pass": 0,
       "box": [
-        572,
-        608,
-        761,
-        772
+        371,
+        771,
+        863,
+        823
       ]
     },
     {
       "id": 8,
       "zIndex": 9,
       "file": "l08.webp",
-      "name": "Mouth",
-      "kind": "object",
+      "name": "Text LIVE TOUR 2026",
+      "kind": "text",
       "pass": 0,
       "box": [
-        604,
-        563,
-        690,
-        581
+        401,
+        784,
+        832,
+        809
       ]
     },
     {
       "id": 9,
       "zIndex": 10,
       "file": "l09.webp",
-      "name": "Front Hair and Bangs",
-      "kind": "object",
+      "name": "Headline Text NEON PULSE",
+      "kind": "text",
       "pass": 0,
       "box": [
-        336,
-        64,
-        900,
-        770
-      ]
-    },
-    {
-      "id": 10,
-      "zIndex": 11,
-      "file": "l10.webp",
-      "name": "Left Eye and Brow",
-      "kind": "object",
-      "pass": 0,
-      "box": [
-        447,
-        347,
-        576,
-        493
-      ]
-    },
-    {
-      "id": 11,
-      "zIndex": 12,
-      "file": "l11.webp",
-      "name": "Right Eye and Brow",
-      "kind": "object",
-      "pass": 0,
-      "box": [
-        669,
-        324,
-        828,
-        468
-      ]
-    },
-    {
-      "id": 12,
-      "zIndex": 13,
-      "file": "l12.webp",
-      "name": "Hand Holding Book",
-      "kind": "object",
-      "pass": 0,
-      "box": [
-        118,
-        910,
-        300,
-        1200
+        183,
+        697,
+        1066,
+        779
       ]
     }
   ]
